@@ -1,0 +1,1 @@
+Used a few classification models and compared different models along with different hyperparameter settings used Grid search. All inferences and comparisions among models and among different hyperparameters have been noted along with the code as blocks.
